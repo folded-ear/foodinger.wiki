@@ -8,3 +8,8 @@
 - `MealPlan`: a collection of `Recipe` in temporal groups describing a planned series of cooking events
 - `Menu`: a `Recipe` comprised of several other sub-`Recipe`s. E.g., _Chili_ and _Cornbread_, with _Garden Salad_ and _Honey Mustard Dressing_.
 - `ShoppingList`: an aggregate list of all `PantryItems` needed for an arbitrary set of `AggregateIngredient`s
+
+## Use Them!
+
+- Sally wants to browse through her `Recipe` library to assemble a `MealPlan` for the week, and then create a `ShoppingList` to make a single trip to the store for everything.
+- Johann has a great fried chicken `Recipe`, and wants to group it with his waffles `Recipe` into a chicken and waffles `Meal` so it's easier to add to a `MealPlan`

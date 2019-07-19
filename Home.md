@@ -12,4 +12,4 @@
 ## Use Them!
 
 - Sally wants to browse through her `Recipe` library to assemble a `MealPlan` for the week, and then create a `ShoppingList` to make a single trip to the store for everything.
-- Johann has a great fried chicken `Recipe`, and wants to group it with his waffles `Recipe` into a chicken and waffles `Meal` so it's easier to add to a `MealPlan`
+- Johann has a great _Fried Chicken_ `Recipe`, and wants to group it with his _Waffles_ `Recipe` into a _Chicken and Waffles_ `Meal` so it's easier to add to a `MealPlan`.

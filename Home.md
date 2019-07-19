@@ -20,4 +20,4 @@
 
 - types should be `ClassNamed` (e.g., `UserPreference`)
 - `PantryItem` literals should be "lowercase and quoted" (e.g., "kosher salt")
-- `Recipe` literals should be _Capitalized and Italicized_ (e.g., _Beef Stew_)
+- `AggregateIngredient` (and subtypes) literals should be _Capitalized and Italicized_ (e.g., _Beef Stew_, _Thanksgiving Dinner_, _Plan for July 19-25_)

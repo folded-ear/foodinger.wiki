@@ -1,4 +1,5 @@
-# UI Components
+# Editor-Parser Schmanky
+## UI Components
 
 -   a single-line editor (an INPUT replacement)
     -   indicate if the ref is parsed or not
@@ -13,7 +14,7 @@
     -   up/down arrows should move to the prev/next editor (if there is one)
         AND maintain the caret position in the line.
 
-# UI Changes
+## UI Changes
 
 -   RecipeForm should use the "list of editors" above instead of TEXTAREA
     for accepting raw ingredients
@@ -26,19 +27,19 @@
     UI, rather than only you open a recipe for viewing. E.g., decorate recipe
     title everywhere.
 
-# DraftRecipeStore
+## DraftRecipeStore
 
 -   no more `rawIngredients` string; rather the ingredients themselves will
     be edited directly. This means synthesizing a "parse result" for the
     current state of the ref (NOT how the parser would parse the raw).
 
-# API Endpoints
+## API Endpoints
 
 -   `/api/recipe/_action` type `PARSE_RAW_REF` w/ parameterized with the raw
     string, and returning a parse result. Some additional parameterization
     of what type(s) of items should be name-matched will be needed too.
 
-# Parser
+## Recognizer
 
 To back the endpoint above accepting a raw string and caret position, and
 returning a result containing two lists:
@@ -68,7 +69,7 @@ The ability to textually "force" a substring to be units or name via some sort
 of markup is desired. Markdown-style emphasis for units and quotes for the name
 seem like reasonable starting points. E.g., `1 _rib_ chopped "celery"`.
 
-# Repositories
+## Repositories
 
 Each repository needs to have a `fuzzyMatch(String guess)` (or something)
 method which returns a `List` of matches, ordered by relevance. Each match

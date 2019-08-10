@@ -35,9 +35,26 @@
 
 ## API Endpoints
 
--   `/api/recipe/_action` type `PARSE_RAW_REF` w/ parameterized with the raw
-    string, and returning a parse result. Some additional parameterization
+-   `/api/recipe/_action` type `RECOGNIZE_ELEMENT` w/ parameterized with the
+    raw string, and returning a parse result. Some additional parameterization
     of what type(s) of items should be name-matched will be needed too.
+
+```
+$ curl 'http://localhost:8080/api/recipe/_actions' \
+   --data-binary '{"type":"RECOGNIZE_ELEMENT","rawElement":"3 1/2 Tbsp wheat germ"}}' \ 
+   | json_pp
+{
+   "completions" : [],
+   "ranges" : [
+      {
+         "type" : "AMOUNT",
+         "end" : 5,
+         "start" : 0
+      }
+   ],
+   "raw" : "3 1/2 Tbsp wheat germ"
+}
+```
 
 ## Recognizer
 

@@ -41,7 +41,7 @@
 
 ```
 $ curl 'http://localhost:8080/api/recipe/_actions' \
-   --data-binary '{"type":"RECOGNIZE_ELEMENT","rawElement":"3 1/2 Tbsp wheat germ"}}' \ 
+   --data-binary '{"type":"RECOGNIZE_ELEMENT","rawElement":"3 1/2 _Tbsp_ \"wheat germ\""}}' \ 
    | json_pp
 {
    "completions" : [],
@@ -50,9 +50,19 @@ $ curl 'http://localhost:8080/api/recipe/_actions' \
          "type" : "AMOUNT",
          "end" : 5,
          "start" : 0
+      },
+      {
+         "type" : "NEW_UNIT",
+         "end" : 12,
+         "start" : 6
+      },
+      {
+         "type" : "NEW_ITEM",
+         "end" : 25,
+         "start" : 13
       }
    ],
-   "raw" : "3 1/2 Tbsp wheat germ"
+   "raw" : "3 1/2 _Tbsp_ \"wheat germ\""
 }
 ```
 

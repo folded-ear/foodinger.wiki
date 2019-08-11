@@ -41,27 +41,36 @@
 
 ```
 $ curl 'http://localhost:8080/api/recipe/_actions' \
-   --data-binary '{"type":"RECOGNIZE_ELEMENT","rawElement":"3 1/2 _Tbsp_ flour"}}'
+   --data-binary '{"type":       "RECOGNIZE_ELEMENT",
+                   "rawElement": "3 1/2 _Tbsp_ glerg"
+                  }'
 {
-   "completions" : [],
+   "suggestions" : [
+      {
+         "target" : {
+            "value" : 49,
+            "type" : "ITEM",
+            "end" : 18,
+            "start" : 13
+         },
+         "name" : "peanut oil"
+      }
+   ],
    "ranges" : [
       {
+         "value" : 3.5,
          "type" : "AMOUNT",
          "end" : 5,
          "start" : 0
       },
       {
+         "value" : 6,
          "type" : "UNIT",
          "end" : 12,
          "start" : 6
-      },
-      {
-         "type" : "ITEM",
-         "end" : 18,
-         "start" : 13
       }
    ],
-   "raw" : "3 1/2 _Tbsp_ flour"
+   "raw" : "3 1/2 _Tbsp_ glerg"
 }
 ```
 
